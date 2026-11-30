@@ -1,6 +1,7 @@
 # Changelog
 
 Release notes for every published IPA. Newest first.
+
 ## BioLearn 7.5.1 (build 89) — 2026-11-30
 
 - Point releases at github.com/Isaaccoding/biolearn
