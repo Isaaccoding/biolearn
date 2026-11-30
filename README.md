@@ -2,7 +2,7 @@
 
 Download the latest build:
 
-**→ [BioLearn.ipa](https://github.com/OWNER/REPO/releases/latest/download/BioLearn.ipa)**
+**→ [BioLearn.ipa](https://github.com/Isaaccoding/biolearn/releases/latest/download/BioLearn.ipa)**
 
 Every release on the [Releases](../../releases) page contains the unsigned BioLearn IPA.
 Sideload it with AltStore, SideStore, Sideloadly, or any tool that signs with your own Apple ID.
