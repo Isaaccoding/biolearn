@@ -1,23 +1,28 @@
 # Changelog
 
-Release notes for every published IPA. Newest first.
+Every published BioLearn build, newest first. Each release lists what was added,
+what was fixed and when it shipped.
 
-## BioLearn 7.5.1 (build 90) — 2026-11-30
+## 7.5.1 (build 90) — 30 Nov 2026
 
-- Refresh the widget on every save and trim the replay sheet
-- Separate changelog entries with a blank line
-- Push the release repo before creating a release
+**Fixed**
+- The Home Screen widget now refreshes on every progress save, so it no longer keeps showing the previous lesson after finishing one elsewhere.
+- Removed the stray lesson title under the King Level button on the replay sheet.
 
-- Asset: `BioLearn.ipa` (44 MB)
-
-
-## BioLearn 7.5.1 (build 89) — 2026-11-30
-
-- Point releases at github.com/Isaaccoding/biolearn
-- Publish each build as an IPA-only GitHub release
-- Document the required commit and push workflow
-- Add replay rewards, path widget, and initial project history
+**Changed**
+- Release notes now group changes into Added / Fixed / Changed and show the release date.
+- Builds are published only after the release repository has a branch to attach them to.
+- The download link points at github.com/Isaaccoding/biolearn.
 
 - Asset: `BioLearn.ipa` (44 MB)
 
+## 7.5.1 (build 89) — 30 Nov 2026
 
+**Added**
+- First public BioLearn build.
+- Replay rewards and the learning-path widget.
+
+**Changed**
+- Created this release repository for IPA downloads only.
+
+- Asset: `BioLearn.ipa` (44 MB)
