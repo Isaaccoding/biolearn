@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.6.0 (build 100) — 1 Dec 2026
+
+**Changed**
+- Redesign the interface around ink-black actions
+
+- Asset: `BioLearn.ipa` (45 MB)
+
+
 ## BioLearn 7.5.1 (build 99) — 1 Dec 2026
 
 **Fixed**

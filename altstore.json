@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "7.6.0",
+          "buildVersion": "100",
+          "marketingVersion": "7.6.0 (100)",
+          "date": "2026-12-01T16:41:00Z",
+          "localizedDescription": "Changed: Redesign the interface around ink-black actions",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.6.0-b100/BioLearn.ipa",
+          "size": 46320117,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "7.5.1",
           "buildVersion": "99",
           "marketingVersion": "7.5.1 (99)",
