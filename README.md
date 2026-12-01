@@ -12,9 +12,10 @@ genetics, evolution, ecology and more.
 [![Latest release](https://img.shields.io/github/v/release/Isaaccoding/biolearn?style=flat-square&label=latest)](https://github.com/Isaaccoding/biolearn/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Isaaccoding/biolearn/total?style=flat-square&label=downloads)](https://github.com/Isaaccoding/biolearn/releases)
 [![Platform](https://img.shields.io/badge/iOS-17%2B-black?style=flat-square&logo=apple&logoColor=white)](https://github.com/Isaaccoding/biolearn/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/Isaaccoding/biolearn/releases/tag/v7.6.0-android)
 [![Changelog](https://img.shields.io/badge/changelog-view-informational?style=flat-square)](CHANGELOG.md)
 
-### [⬇ Download the latest IPA](https://github.com/Isaaccoding/biolearn/releases/latest/download/BioLearn.ipa)
+### [⬇ iPhone (IPA)](https://github.com/Isaaccoding/biolearn/releases/latest/download/BioLearn.ipa) · [⬇ Android (APK)](https://github.com/Isaaccoding/biolearn/releases/download/v7.6.0-android/BioLearn-android.apk)
 
 </div>
 
@@ -38,7 +39,23 @@ without turning it into a job.
 - **AI biology tutor** — chat with an AI tutor, or share a link, video or article from another app and get a biology explanation. Bring your own provider key; BioLearn Free works with no key.
 - **52 languages**, including right-to-left layouts, plus light/dark themes, Face ID lock, Home Screen widget and automatic backups.
 
+The **Android build** is a full Flutter port on the same design system: ink-black actions on warm
+paper, the same 88 lessons and 1,055 questions, and all six interactive labs — natural selection,
+diffusion, photosynthesis, Punnett grids, enzyme kinetics and osmosis — plus missions, ranks and a
+shield-and-gems economy. Plant Hunt, Field Lens, jogging, the widget, the AI tutor, Face ID lock and
+the 52-language interface are iOS-only for now.
+
 ## Install
+
+### Android
+
+1. Download [`BioLearn-android.apk`](https://github.com/Isaaccoding/biolearn/releases/download/v7.6.0-android/BioLearn-android.apk) on your phone.
+2. Open the file and allow **Install unknown apps** for your browser or file manager if Android asks.
+3. Launch BioLearn, pick a name and start the first lesson.
+
+No account, no sign-up and no internet needed — the whole course is inside the APK.
+
+### iPhone
 
 > The IPA is **unsigned**. iOS will only run it after it is signed with your own Apple ID.
 
@@ -64,13 +81,13 @@ changed.
 
 ## Requirements
 
-| | |
-|---|---|
-| Platform | iOS 17.0 or later |
-| Size | ~44 MB |
-| Bundle ID | `com.biolearn.BiologyApp` |
-| Languages | 52 interface languages |
-| Price | Free |
+| | iPhone | Android |
+|---|---|---|
+| Platform | iOS 17.0 or later | Android 5.0 or later |
+| Size | ~44 MB | ~22 MB |
+| Package | `com.biolearn.BiologyApp` | `com.biolearn.biologyapp` |
+| Languages | 52 interface languages | English course, shared with iOS |
+| Price | Free | Free |
 
 ## What's new
 
@@ -81,8 +98,8 @@ See [CHANGELOG.md](CHANGELOG.md) for the full history, or
 ## About this repository
 
 This repository is a download page, not the source. BioLearn is built locally and only
-the finished `BioLearn.ipa` is uploaded as a release asset — there are no source folders,
-project files or signing credentials here.
+the finished `BioLearn.ipa` and `BioLearn-android.apk` are uploaded as release assets —
+there are no source folders, project files or signing credentials here.
 
 ## Questions
 

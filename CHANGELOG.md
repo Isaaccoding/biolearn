@@ -2,6 +2,16 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.6.0 for Android (build 100) — 1 Dec 2026
+
+**Added**
+- Add an Android rebuild of 7.6.0: ink-black actions, paper surfaces, hairline cards, a flat tab bar and a black launch screen
+- Add the six interactive labs — natural selection, diffusion, photosynthesis, Punnett grids, enzyme kinetics and osmosis — with live simulations
+- Add Missions, Ranks and Shop tabs with a daily goal, three daily missions, a ten-rank ladder and a gem economy
+
+- Asset: `BioLearn-android.apk` (22 MB)
+
+
 ## BioLearn 7.6.0 (build 100) — 1 Dec 2026
 
 **Changed**
