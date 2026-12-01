@@ -48,6 +48,20 @@ without turning it into a job.
 
 Free Apple IDs re-sign every 7 days; a paid Apple Developer account gets a year.
 
+### Add BioLearn to AltStore
+
+AltStore and SideStore can follow this repository as a source, so each new build
+shows up as an update instead of a manual download:
+
+```
+https://raw.githubusercontent.com/Isaaccoding/biolearn/main/altstore.json
+```
+
+In AltStore open **My Apps → + → Add Source**, paste the link, then install
+BioLearn from the **BioLearn builds** source. SideStore takes the same link under
+**Sources → +**. Every published build is listed with its version, size and what
+changed.
+
 ## Requirements
 
 | | |

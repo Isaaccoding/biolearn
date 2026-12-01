@@ -1,0 +1,51 @@
+{
+  "name": "BioLearn builds",
+  "identifier": "com.isaaccoding.biolearn.source",
+  "subtitle": "Unsigned BioLearn IPAs, one per build.",
+  "description": "Every published BioLearn build, ready for AltStore or SideStore to sign with your own Apple ID. Biology in three-minute lessons, interactive labs, a Plant Hunt for what is growing near you, and a jog tracker that keeps your streak alive.",
+  "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/icon-1024.png",
+  "headerURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/header.png",
+  "website": "https://github.com/Isaaccoding/biolearn",
+  "tintColor": "#58CC02",
+  "featuredApps": [
+    "com.biolearn.BiologyApp"
+  ],
+  "apps": [
+    {
+      "name": "BioLearn",
+      "bundleIdentifier": "com.biolearn.BiologyApp",
+      "developerName": "Isaac (@madebyIsaac)",
+      "subtitle": "Learn biology one small discovery at a time.",
+      "localizedDescription": "Short guided lessons with one idea each: read a short explanation, answer a few questions, then meet the concept again in a quiz. XP, streaks and hearts keep the habit going, with interactive labs for photosynthesis, osmosis, genetics and natural selection, a Plant Hunt that matches the plants near you, and a jog tracker for your route and pace.",
+      "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/icon-1024.png",
+      "tintColor": "#58CC02",
+      "category": "education",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "7.5.1",
+          "buildVersion": "97",
+          "marketingVersion": "7.5.1 (97)",
+          "date": "2026-12-01T14:25:41Z",
+          "localizedDescription": "Added: Add a skippable Face ID setup step with a 3D SceneKit hero to onboarding",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.5.1-b97/BioLearn.ipa",
+          "size": 46248740,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "BioLearn uses the camera to photograph plants for identification with Pl@ntNet.",
+          "NSFaceIDUsageDescription": "BioLearn uses Face ID to approve access to your profile and progress.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "BioLearn keeps tracking your live jogging route, distance, and pace when the screen is locked or you switch apps during a jog.",
+          "NSLocationWhenInUseUsageDescription": "BioLearn uses your location to estimate your climate zone, suggest plants nearby, and track your jogging route.",
+          "NSPhotoLibraryUsageDescription": "BioLearn lets you choose a photo of a plant to identify with Pl@ntNet."
+        }
+      }
+    }
+  ],
+  "news": []
+}
