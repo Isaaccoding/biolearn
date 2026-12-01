@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "7.7.0",
+          "buildVersion": "101",
+          "marketingVersion": "7.7.0 (101)",
+          "date": "2026-12-01T17:55:53Z",
+          "localizedDescription": "Maintenance build.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.7.0-b101/BioLearn.ipa",
+          "size": 46839621,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "7.6.0",
           "buildVersion": "100",
           "marketingVersion": "7.6.0 (100)",
