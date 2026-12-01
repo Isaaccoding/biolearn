@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.9.1 (build 107) — 1 Dec 2026
+
+**Added**
+- Add photo lessons and move Plant Hunt beside Field Lens
+
+- Asset: `BioLearn.ipa` (49 MB)
+
+
 ## BioLearn 7.9.0 (build 106) — 1 Dec 2026
 
 **Added**
