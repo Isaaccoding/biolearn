@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.5.1 (build 95) — 1 Dec 2026
+
+**Changed**
+- Simplify the splash screen to a plain background with only the logo
+
+- Asset: `BioLearn.ipa` (44 MB)
+
+
 ## BioLearn 7.5.1 (build 94) — 1 Dec 2026
 
 **Fixed**
