@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.8.1 (build 103) — 1 Dec 2026
+
+**Added**
+- Add notification and location setup pages and a liquid-glass dock
+
+- Asset: `BioLearn.ipa` (48 MB)
+
+
 ## BioLearn 7.8.0 (build 102) — 1 Dec 2026
 
 **Changed**

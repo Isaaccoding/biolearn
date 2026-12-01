@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "7.8.1",
+          "buildVersion": "103",
+          "marketingVersion": "7.8.1 (103)",
+          "date": "2026-12-01T18:31:41Z",
+          "localizedDescription": "Added: Add notification and location setup pages and a liquid-glass dock",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.8.1-b103/BioLearn.ipa",
+          "size": 49292434,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "7.8.0",
           "buildVersion": "102",
           "marketingVersion": "7.8.0 (102)",
