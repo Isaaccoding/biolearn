@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.8.2 (build 104) — 1 Dec 2026
+
+**Changed**
+- Adopt Apple Liquid Glass for the dock
+
+- Asset: `BioLearn.ipa` (48 MB)
+
+
 ## BioLearn 7.8.1 (build 103) — 1 Dec 2026
 
 **Added**

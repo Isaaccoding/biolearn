@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "7.8.2",
+          "buildVersion": "104",
+          "marketingVersion": "7.8.2 (104)",
+          "date": "2026-12-01T18:42:12Z",
+          "localizedDescription": "Changed: Adopt Apple Liquid Glass for the dock",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.8.2-b104/BioLearn.ipa",
+          "size": 49421954,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "7.8.1",
           "buildVersion": "103",
           "marketingVersion": "7.8.1 (103)",
