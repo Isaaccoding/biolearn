@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.5.1 (build 93) — 1 Dec 2026
+
+**Fixed**
+- Fix the Home Screen widget stuck on its placeholder instead of the streak
+
+- Asset: `BioLearn.ipa` (44 MB)
+
+
 ## BioLearn 7.5.1 (build 92) — 1 Dec 2026
 
 **Fixed**
