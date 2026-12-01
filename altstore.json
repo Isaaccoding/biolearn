@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "7.8.3",
+          "buildVersion": "105",
+          "marketingVersion": "7.8.3 (105)",
+          "date": "2026-12-01T18:59:51Z",
+          "localizedDescription": "Changed: Make the Liquid Glass dock hold-and-drag interactive",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.8.3-b105/BioLearn.ipa",
+          "size": 49393826,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "7.8.2",
           "buildVersion": "104",
           "marketingVersion": "7.8.2 (104)",

@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.8.3 (build 105) — 1 Dec 2026
+
+**Changed**
+- Make the Liquid Glass dock hold-and-drag interactive
+
+- Asset: `BioLearn.ipa` (48 MB)
+
+
 ## BioLearn 7.8.2 (build 104) — 1 Dec 2026
 
 **Changed**
