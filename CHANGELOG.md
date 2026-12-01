@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.5.1 (build 92) — 1 Dec 2026
+
+**Fixed**
+- Fix the bottom tab bar getting stuck hidden after lessons, quizzes and jogs
+
+- Asset: `BioLearn.ipa` (44 MB)
+
+
 ## BioLearn 7.5.1 (build 91) — 1 Dec 2026
 
 **Fixed**
