@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.5.1 (build 96) — 1 Dec 2026
+
+**Changed**
+- Restyle the splash as a logo drop and wordmark reveal on a flat green field
+
+- Asset: `BioLearn.ipa` (45 MB)
+
+
 ## BioLearn 7.5.1 (build 95) — 1 Dec 2026
 
 **Changed**
