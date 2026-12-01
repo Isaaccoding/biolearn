@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.9.0 (build 106) — 1 Dec 2026
+
+**Changed**
+- Keep the dock's glass selection inside the bar
+
+- Asset: `BioLearn.ipa` (49 MB)
+
+
 ## BioLearn 7.8.3 (build 105) — 1 Dec 2026
 
 **Changed**

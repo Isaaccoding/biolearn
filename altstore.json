@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "7.9.0",
+          "buildVersion": "106",
+          "marketingVersion": "7.9.0 (106)",
+          "date": "2026-12-01T19:39:12Z",
+          "localizedDescription": "Changed: Keep the dock's glass selection inside the bar",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.9.0-b106/BioLearn.ipa",
+          "size": 50796656,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "7.8.3",
           "buildVersion": "105",
           "marketingVersion": "7.8.3 (105)",
