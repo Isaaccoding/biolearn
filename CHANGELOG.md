@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.8.0 (build 102) — 1 Dec 2026
+
+**Changed**
+- Rebuild the Profile screen as a proper settings surface
+
+- Asset: `BioLearn.ipa` (47 MB)
+
+
 ## BioLearn 7.7.0 (build 101) — 1 Dec 2026
 
 - Maintenance build
