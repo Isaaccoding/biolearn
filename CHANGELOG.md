@@ -4,8 +4,10 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 ## BioLearn 7.9.1 (build 107) — 1 Dec 2026
 
-**Added**
-- Add photo lessons and move Plant Hunt beside Field Lens
+**Changed**
+- Learning paths no longer follow a fixed four-step zigzag: nodes scatter
+  sideways and the rows are spaced unevenly, so every topic and unit draws its
+  own hand-placed trail
 
 - Asset: `BioLearn.ipa` (49 MB)
 

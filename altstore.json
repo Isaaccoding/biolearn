@@ -27,7 +27,7 @@
           "buildVersion": "107",
           "marketingVersion": "7.9.1 (107)",
           "date": "2026-12-01T20:21:16Z",
-          "localizedDescription": "Added: Add photo lessons and move Plant Hunt beside Field Lens",
+          "localizedDescription": "Changed: Learning paths no longer follow a fixed four-step zigzag. Nodes scatter sideways and the rows are spaced unevenly, so every topic and unit draws its own hand-placed trail.",
           "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.9.1-b107/BioLearn.ipa",
           "size": 50795728,
           "minOSVersion": "17.0"
