@@ -2,6 +2,18 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.7.0 for Android (build 101) — 1 Dec 2026
+
+**Added**
+- Add Plant Hunt: seven biomes from GPS, seasons, a 70-species field guide, walk radius, daily targets, a field journal and rarity-scaled XP
+- Add Field Lens: identify a plant from a photo with Pl@ntNet, with the key kept on the device and clear errors for limits and bad keys
+- Add Jog: 5K to 40K goals with GPS distance, live pace, XP bonuses and a saved run log
+- Add Ask Bio: an AI biology tutor using OpenAI, Anthropic, Gemini, OpenRouter, Groq, Mistral, xAI, DeepSeek or the keyless free tutor
+- Add the four features to the learning home as an "Out in the world" section
+
+- Asset: `BioLearn-android.apk` (23 MB)
+
+
 ## BioLearn 7.6.0 for Android (build 100) — 1 Dec 2026
 
 **Added**

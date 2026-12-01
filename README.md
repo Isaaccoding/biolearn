@@ -12,10 +12,10 @@ genetics, evolution, ecology and more.
 [![Latest release](https://img.shields.io/github/v/release/Isaaccoding/biolearn?style=flat-square&label=latest)](https://github.com/Isaaccoding/biolearn/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Isaaccoding/biolearn/total?style=flat-square&label=downloads)](https://github.com/Isaaccoding/biolearn/releases)
 [![Platform](https://img.shields.io/badge/iOS-17%2B-black?style=flat-square&logo=apple&logoColor=white)](https://github.com/Isaaccoding/biolearn/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/Isaaccoding/biolearn/releases/tag/v7.6.0-android)
+[![Platform](https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/Isaaccoding/biolearn/releases/tag/v7.7.0-android)
 [![Changelog](https://img.shields.io/badge/changelog-view-informational?style=flat-square)](CHANGELOG.md)
 
-### [⬇ iPhone (IPA)](https://github.com/Isaaccoding/biolearn/releases/latest/download/BioLearn.ipa) · [⬇ Android (APK)](https://github.com/Isaaccoding/biolearn/releases/download/v7.6.0-android/BioLearn-android.apk)
+### [⬇ iPhone (IPA)](https://github.com/Isaaccoding/biolearn/releases/latest/download/BioLearn.ipa) · [⬇ Android (APK)](https://github.com/Isaaccoding/biolearn/releases/download/v7.7.0-android/BioLearn-android.apk)
 
 </div>
 
@@ -40,16 +40,18 @@ without turning it into a job.
 - **52 languages**, including right-to-left layouts, plus light/dark themes, Face ID lock, Home Screen widget and automatic backups.
 
 The **Android build** is a full Flutter port on the same design system: ink-black actions on warm
-paper, the same 88 lessons and 1,055 questions, and all six interactive labs — natural selection,
-diffusion, photosynthesis, Punnett grids, enzyme kinetics and osmosis — plus missions, ranks and a
-shield-and-gems economy. Plant Hunt, Field Lens, jogging, the widget, the AI tutor, Face ID lock and
-the 52-language interface are iOS-only for now.
+paper, the same 88 lessons and 1,055 questions, all six interactive labs, missions, ranks and a
+gems economy. It also carries the world features — **Plant Hunt** (seven biomes, GPS, a 70-species
+field guide and a journal), **Field Lens** (photo identification with Pl@ntNet), **Jog** (5K to 40K
+with GPS pace and XP) and **Ask Bio** (an AI tutor on your own provider key). Sign-in with sync,
+reminder notifications, the Face ID lock, the Home Screen widget, the jogging Live Activity, the
+share extension and the 52 translated interfaces are iOS-only for now.
 
 ## Install
 
 ### Android
 
-1. Download [`BioLearn-android.apk`](https://github.com/Isaaccoding/biolearn/releases/download/v7.6.0-android/BioLearn-android.apk) on your phone.
+1. Download [`BioLearn-android.apk`](https://github.com/Isaaccoding/biolearn/releases/download/v7.7.0-android/BioLearn-android.apk) on your phone.
 2. Open the file and allow **Install unknown apps** for your browser or file manager if Android asks.
 3. Launch BioLearn, pick a name and start the first lesson.
 
@@ -84,7 +86,7 @@ changed.
 | | iPhone | Android |
 |---|---|---|
 | Platform | iOS 17.0 or later | Android 5.0 or later |
-| Size | ~44 MB | ~22 MB |
+| Size | ~44 MB | ~23 MB |
 | Package | `com.biolearn.BiologyApp` | `com.biolearn.biologyapp` |
 | Languages | 52 interface languages | English course, shared with iOS |
 | Price | Free | Free |
