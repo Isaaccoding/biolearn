@@ -5,9 +5,14 @@ Every published BioLearn build, newest first. Each release lists what was added,
 ## BioLearn 7.8.3 (build 105) — 1 Dec 2026
 
 **Changed**
-- Make the Liquid Glass dock hold-and-drag interactive
+- Keep the dock's glass selection inside the bar: the lozenge is smaller, inset
+  from the capsule's ends, and its hover glow is a tight shadow rather than a halo
+- Trim the dock's unused glass identity and give its position and stretch one spring
 
-- Asset: `BioLearn.ipa` (48 MB)
+**Android**
+- Port the hold-and-drag glass dock to the Flutter app
+
+- Asset: `BioLearn.ipa` (48 MB) · `BioLearn-android.apk` (22 MB)
 
 
 ## BioLearn 7.8.2 (build 104) — 1 Dec 2026

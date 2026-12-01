@@ -12,10 +12,10 @@ genetics, evolution, ecology and more.
 [![Latest release](https://img.shields.io/github/v/release/Isaaccoding/biolearn?style=flat-square&label=latest)](https://github.com/Isaaccoding/biolearn/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Isaaccoding/biolearn/total?style=flat-square&label=downloads)](https://github.com/Isaaccoding/biolearn/releases)
 [![Platform](https://img.shields.io/badge/iOS-17%2B-black?style=flat-square&logo=apple&logoColor=white)](https://github.com/Isaaccoding/biolearn/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/Isaaccoding/biolearn/releases/tag/v7.7.0-android)
+[![Platform](https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/Isaaccoding/biolearn/releases/tag/v7.8.3-android)
 [![Changelog](https://img.shields.io/badge/changelog-view-informational?style=flat-square)](CHANGELOG.md)
 
-### [⬇ iPhone (IPA)](https://github.com/Isaaccoding/biolearn/releases/latest/download/BioLearn.ipa) · [⬇ Android (APK)](https://github.com/Isaaccoding/biolearn/releases/download/v7.7.0-android/BioLearn-android.apk)
+### [⬇ iPhone (IPA)](https://github.com/Isaaccoding/biolearn/releases/latest/download/BioLearn.ipa) · [⬇ Android (APK)](https://github.com/Isaaccoding/biolearn/releases/download/v7.8.3-android/BioLearn-android.apk)
 
 </div>
 
@@ -51,7 +51,7 @@ share extension and the 52 translated interfaces are iOS-only for now.
 
 ### Android
 
-1. Download [`BioLearn-android.apk`](https://github.com/Isaaccoding/biolearn/releases/download/v7.7.0-android/BioLearn-android.apk) on your phone.
+1. Download [`BioLearn-android.apk`](https://github.com/Isaaccoding/biolearn/releases/download/v7.8.3-android/BioLearn-android.apk) on your phone.
 2. Open the file and allow **Install unknown apps** for your browser or file manager if Android asks.
 3. Launch BioLearn, pick a name and start the first lesson.
 
