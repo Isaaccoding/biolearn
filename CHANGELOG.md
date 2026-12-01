@@ -10,15 +10,6 @@ Every published BioLearn build, newest first. Each release lists what was added,
 - Asset: `BioLearn.ipa` (45 MB)
 
 
-## BioLearn 7.5.1 for Android (build 98) — 1 Dec 2026
-
-**Added**
-- Add an Android build carrying the full course: 10 worlds, 88 lessons and 1,055 questions, offline
-- Add the Android splash, name onboarding, lesson reader, practice quizzes and profile with XP, streaks, hearts and dark appearance
-
-- Asset: `BioLearn-android.apk` (21 MB)
-
-
 ## BioLearn 7.5.1 (build 98) — 1 Dec 2026
 
 **Added**
