@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.5.1 (build 97) — 1 Dec 2026
+
+**Added**
+- Add a skippable Face ID setup step with a 3D SceneKit hero to onboarding
+
+- Asset: `BioLearn.ipa` (45 MB)
+
+
 ## BioLearn 7.5.1 (build 96) — 1 Dec 2026
 
 **Changed**
