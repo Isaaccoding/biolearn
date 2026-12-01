@@ -1,6 +1,17 @@
 # Changelog
 
 Every published BioLearn build, newest first. Each release lists what was added,
+
+## BioLearn 7.5.1 (build 91) — 1 Dec 2026
+
+**Fixed**
+- Fix the missing bottom tab bar after leaving a lesson
+
+**Changed**
+- Group release notes by Added, Fixed and Changed
+
+- Asset: `BioLearn.ipa` (44 MB)
+
 what was fixed and when it shipped.
 
 ## 7.5.1 (build 90) — 30 Nov 2026
