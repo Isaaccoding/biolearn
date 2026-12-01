@@ -24,6 +24,16 @@
       "versions": [
         {
           "version": "7.5.1",
+          "buildVersion": "99",
+          "marketingVersion": "7.5.1 (99)",
+          "date": "2026-12-01T16:13:32Z",
+          "localizedDescription": "Fixed: Fix shared YouTube links reaching the AI with no content",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.5.1-b99/BioLearn.ipa",
+          "size": 46314228,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.5.1",
           "buildVersion": "98",
           "marketingVersion": "7.5.1 (98)",
           "date": "2026-12-01T14:43:19Z",

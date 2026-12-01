@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.5.1 (build 99) — 1 Dec 2026
+
+**Fixed**
+- Fix shared YouTube links reaching the AI with no content
+
+- Asset: `BioLearn.ipa` (45 MB)
+
+
 ## BioLearn 7.5.1 for Android (build 98) — 1 Dec 2026
 
 **Added**
