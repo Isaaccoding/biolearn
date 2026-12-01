@@ -4,8 +4,13 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 ## BioLearn 7.9.0 (build 106) — 1 Dec 2026
 
+**Added**
+- Lesson from a photo: photograph anything alive and BioLearn AI either answers
+  outright or writes a custom lesson with questions from what it can see
+- A leaf-and-lens Plant Hunt icon in the Home header
+
 **Changed**
-- Keep the dock's glass selection inside the bar
+- Plant Hunt leaves the feed; its old card now holds the photo lesson
 
 - Asset: `BioLearn.ipa` (49 MB)
 
