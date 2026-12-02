@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.9.2 (build 108) — 2 Dec 2026
+
+**Changed**
+- Give the tabs one design system and rebuild the dock
+
+- Asset: `BioLearn.ipa` (49 MB)
+
+
 ## BioLearn 7.9.1 (build 107) — 1 Dec 2026
 
 **Changed**

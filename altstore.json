@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "7.9.2",
+          "buildVersion": "108",
+          "marketingVersion": "7.9.2 (108)",
+          "date": "2026-12-02T17:26:27Z",
+          "localizedDescription": "Changed: Give the tabs one design system and rebuild the dock",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.9.2-b108/BioLearn.ipa",
+          "size": 50723840,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "7.9.1",
           "buildVersion": "107",
           "marketingVersion": "7.9.1 (107)",
