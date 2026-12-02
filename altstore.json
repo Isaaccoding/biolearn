@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "7.9.3",
+          "buildVersion": "109",
+          "marketingVersion": "7.9.3 (109)",
+          "date": "2026-12-02T17:43:52Z",
+          "localizedDescription": "Changed: Fade between tabs instead of swapping them",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.9.3-b109/BioLearn.ipa",
+          "size": 50730448,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "7.9.2",
           "buildVersion": "108",
           "marketingVersion": "7.9.2 (108)",

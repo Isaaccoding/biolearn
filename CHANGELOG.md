@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 7.9.3 (build 109) — 2 Dec 2026
+
+**Changed**
+- Fade between tabs instead of swapping them
+
+- Asset: `BioLearn.ipa` (49 MB)
+
+
 ## BioLearn 7.9.2 (build 108) — 2 Dec 2026
 
 **Changed**
