@@ -2,6 +2,15 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## TokCatch 1.0 (build 1) — 3 Dec 2026
+
+**Added**
+- Saved TikTok videos from a video link or a profile's newest ten, with captions and hashtags
+- An optional TikTok account connection for posting a download
+
+- Asset: `TokCatch.ipa` (1 MB)
+
+
 ## BioLearn 8.10 (build 120) — 3 Dec 2026
 
 **Changed**
