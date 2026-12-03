@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.7 (build 117) — 3 Dec 2026
+
+**Added**
+- Add a Delete Profile action under Sign Out
+
+- Asset: `BioLearn.ipa` (50 MB)
+
+
 ## BioLearn 8.6 (build 116) — 3 Dec 2026
 
 **Fixed**

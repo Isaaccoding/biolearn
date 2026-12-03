@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.7",
+          "buildVersion": "117",
+          "marketingVersion": "8.7 (117)",
+          "date": "2026-12-03T17:20:51Z",
+          "localizedDescription": "Added: Add a Delete Profile action under Sign Out",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.7-b117/BioLearn.ipa",
+          "size": 51587758,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "8.6",
           "buildVersion": "116",
           "marketingVersion": "8.6 (116)",
