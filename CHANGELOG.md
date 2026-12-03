@@ -2,6 +2,18 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## TokCatch 1.3 (build 4) — 3 Dec 2026
+
+**Added**
+- A Post button on every saved video, with the caption and hashtags to edit
+- Posting through TikTok's share sheet, so no client key is needed
+
+**Removed**
+- The client key sign-in screen and the automatic posting switch
+
+- Asset: `TokCatch.ipa` (1 MB)
+
+
 ## TokCatch 1.2 (build 3) — 3 Dec 2026
 
 **Changed**

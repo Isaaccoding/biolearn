@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.3",
+          "buildVersion": "4",
+          "marketingVersion": "1.3 (4)",
+          "date": "2026-12-03T18:30:29Z",
+          "localizedDescription": "Every saved video has a Post button that edits its caption and hashtags, then hands the video to the TikTok app; no client key is needed.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v1.3-b4/TokCatch.ipa",
+          "size": 1936857,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2",
           "buildVersion": "3",
           "marketingVersion": "1.2 (3)",
