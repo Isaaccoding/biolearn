@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.9 (build 119) — 3 Dec 2026
+
+**Changed**
+- Changed the app's chrome copy and type to stop reading as AI-generated
+
+- Asset: `BioLearn.ipa` (50 MB)
+
+
 ## BioLearn 8.8 (build 118) — 3 Dec 2026
 
 **Changed**

@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.9",
+          "buildVersion": "119",
+          "marketingVersion": "8.9 (119)",
+          "date": "2026-12-03T17:47:18Z",
+          "localizedDescription": "Changed: Changed the app's chrome copy and type to stop reading as AI-generated",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.9-b119/BioLearn.ipa",
+          "size": 52344582,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "8.8",
           "buildVersion": "118",
           "marketingVersion": "8.8 (118)",
