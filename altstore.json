@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.5",
+          "buildVersion": "6",
+          "marketingVersion": "1.5 (6)",
+          "date": "2026-12-03T18:39:57Z",
+          "localizedDescription": "The Post sheet now sends a video to any posting app on your phone, Buffer included, instead of only TikTok.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v1.5-b6/TokCatch.ipa",
+          "size": 1960937,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4",
           "buildVersion": "5",
           "marketingVersion": "1.4 (5)",

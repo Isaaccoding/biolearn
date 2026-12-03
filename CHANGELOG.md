@@ -2,6 +2,15 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## TokCatch 1.5 (build 6) — 3 Dec 2026
+
+**Changed**
+- The Post button now shares to any posting app, Buffer and the rest included
+- Its copy no longer pretends TikTok is the only destination
+
+- Asset: `TokCatch.ipa` (1 MB)
+
+
 ## TokCatch 1.4 (build 5) — 3 Dec 2026
 
 **Added**
