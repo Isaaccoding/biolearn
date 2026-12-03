@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.6",
+          "buildVersion": "116",
+          "marketingVersion": "8.6 (116)",
+          "date": "2026-12-03T17:09:05Z",
+          "localizedDescription": "Fixed: Fix Sign in with Apple failing with a raw error 1000",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.6-b116/BioLearn.ipa",
+          "size": 51539598,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "8.5",
           "buildVersion": "115",
           "marketingVersion": "8.5 (115)",

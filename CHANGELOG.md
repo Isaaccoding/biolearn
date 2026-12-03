@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.6 (build 116) — 3 Dec 2026
+
+**Fixed**
+- Fix Sign in with Apple failing with a raw error 1000
+
+- Asset: `BioLearn.ipa` (50 MB)
+
+
 ## BioLearn 8.5 (build 115) — 3 Dec 2026
 
 **Added**
