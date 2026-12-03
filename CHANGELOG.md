@@ -2,6 +2,18 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## TokCatch 1.1 (build 2) — 3 Dec 2026
+
+**Fixed**
+- Fixed share links such as vm.tiktok.com/ZN…, which never opened
+- Fixed the video file answering 403 because the page's cookies were not sent
+
+**Added**
+- Added Sign in to TikTok to the ⋯ menu, with posting of each download
+
+- Asset: `TokCatch.ipa` (2 MB)
+
+
 ## TokCatch 1.0 (build 1) — 3 Dec 2026
 
 **Added**

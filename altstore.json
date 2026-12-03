@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1",
+          "buildVersion": "2",
+          "marketingVersion": "1.1 (2)",
+          "date": "2026-12-03T18:18:23Z",
+          "localizedDescription": "Share links from the share sheet now open and download, and the ⋯ menu signs in to TikTok, which then posts each download to your account.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v1.1-b2/TokCatch.ipa",
+          "size": 2001929,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0",
           "buildVersion": "1",
           "marketingVersion": "1.0 (1)",
