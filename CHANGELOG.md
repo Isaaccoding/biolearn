@@ -2,6 +2,15 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## TokCatch 1.2 (build 3) — 3 Dec 2026
+
+**Changed**
+- Signing in without a client key now says why and opens the Account tab
+- The Account tab links to the TikTok developer portal and says a key is needed
+
+- Asset: `TokCatch.ipa` (2 MB)
+
+
 ## TokCatch 1.1 (build 2) — 3 Dec 2026
 
 **Fixed**
