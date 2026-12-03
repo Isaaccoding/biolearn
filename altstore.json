@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.1",
+          "buildVersion": "111",
+          "marketingVersion": "8.1 (111)",
+          "date": "2026-12-03T15:13:01Z",
+          "localizedDescription": "Added: Add Deutsch with a Balladen curriculum behind the GG3 subject code",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.1-b111/BioLearn.ipa",
+          "size": 51567630,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "8.0",
           "buildVersion": "110",
           "marketingVersion": "8.0 (110)",

@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.1 (build 111) — 3 Dec 2026
+
+**Added**
+- Add Deutsch with a Balladen curriculum behind the GG3 subject code
+
+- Asset: `BioLearn.ipa` (50 MB)
+
+
 ## BioLearn 8.0 (build 110) — 3 Dec 2026
 
 **Added**
