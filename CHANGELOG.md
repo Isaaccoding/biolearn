@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## TokCatch 1.4 (build 5) — 3 Dec 2026
+
+**Added**
+- A Post button on each finished card in the Catch queue
+
+- Asset: `TokCatch.ipa` (1 MB)
+
+
 ## TokCatch 1.3 (build 4) — 3 Dec 2026
 
 **Added**

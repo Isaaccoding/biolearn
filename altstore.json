@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4",
+          "buildVersion": "5",
+          "marketingVersion": "1.4 (5)",
+          "date": "2026-12-03T18:35:18Z",
+          "localizedDescription": "A finished download on the Catch tab now has its own Post button, so a video can go straight to TikTok without opening the Library.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v1.4-b5/TokCatch.ipa",
+          "size": 1960937,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.3",
           "buildVersion": "4",
           "marketingVersion": "1.3 (4)",
