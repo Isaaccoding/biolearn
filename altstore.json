@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.4",
+          "buildVersion": "114",
+          "marketingVersion": "8.4 (114)",
+          "date": "2026-12-03T16:44:19Z",
+          "localizedDescription": "Changed: Redesign BioLearn around a dark editorial look and dot-matrix reveal",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.4-b114/BioLearn.ipa",
+          "size": 51473438,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "8.3",
           "buildVersion": "113",
           "marketingVersion": "8.3 (113)",

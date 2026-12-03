@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.4 (build 114) — 3 Dec 2026
+
+**Changed**
+- Redesign BioLearn around a dark editorial look and dot-matrix reveal
+
+- Asset: `BioLearn.ipa` (50 MB)
+
+
 ## BioLearn 8.3 (build 113) — 3 Dec 2026
 
 **Fixed**
