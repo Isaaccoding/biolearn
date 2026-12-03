@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.7",
+          "buildVersion": "8",
+          "marketingVersion": "1.7 (8)",
+          "date": "2026-12-03T19:08:13Z",
+          "localizedDescription": "Downloads now keep going in the background and show their progress in the Dynamic Island and on the Lock Screen.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v1.7-b8/TokCatch.ipa",
+          "size": 2124457,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.6",
           "buildVersion": "7",
           "marketingVersion": "1.6 (7)",

@@ -2,6 +2,18 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## TokCatch 1.7 (build 8) — 3 Dec 2026
+
+**Added**
+- A Live Activity for the queue, shown in the Dynamic Island and on the Lock Screen
+- Background downloads, so a queue keeps going while the app is not open
+
+**Changed**
+- Changed a refused photo album to leave the saved file in place instead of failing the card
+
+- Asset: `TokCatch.ipa` (2 MB)
+
+
 ## TokCatch 1.6 (build 7) — 3 Dec 2026
 
 **Changed**
