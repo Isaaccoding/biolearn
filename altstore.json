@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.8",
+          "buildVersion": "118",
+          "marketingVersion": "8.8 (118)",
+          "date": "2026-12-03T17:34:40Z",
+          "localizedDescription": "Changed: Apply the SwiftUI Pro and HIG design passes across the app",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.8-b118/BioLearn.ipa",
+          "size": 51680062,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "8.7",
           "buildVersion": "117",
           "marketingVersion": "8.7 (117)",

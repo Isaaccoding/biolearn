@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.8 (build 118) — 3 Dec 2026
+
+**Changed**
+- Apply the SwiftUI Pro and HIG design passes across the app
+
+- Asset: `BioLearn.ipa` (50 MB)
+
+
 ## BioLearn 8.7 (build 117) — 3 Dec 2026
 
 **Added**
