@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.0 (build 110) — 3 Dec 2026
+
+**Added**
+- Add a hidden maths subject behind the GG2 subject code
+
+- Asset: `BioLearn.ipa` (49 MB)
+
+
 ## BioLearn 7.9.3 (build 109) — 2 Dec 2026
 
 **Changed**

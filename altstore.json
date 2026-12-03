@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.0",
+          "buildVersion": "110",
+          "marketingVersion": "8.0 (110)",
+          "date": "2026-12-03T05:54:52Z",
+          "localizedDescription": "Added: Add a hidden maths subject behind the GG2 subject code",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.0-b110/BioLearn.ipa",
+          "size": 51345054,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "7.9.3",
           "buildVersion": "109",
           "marketingVersion": "7.9.3 (109)",
