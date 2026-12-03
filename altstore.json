@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.3",
+          "buildVersion": "113",
+          "marketingVersion": "8.3 (113)",
+          "date": "2026-12-03T16:10:56Z",
+          "localizedDescription": "Fixed: Fix the Profile tab closing the app the moment it opens",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.3-b113/BioLearn.ipa",
+          "size": 51443790,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "8.2",
           "buildVersion": "112",
           "marketingVersion": "8.2 (112)",

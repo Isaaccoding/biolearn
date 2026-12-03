@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.3 (build 113) — 3 Dec 2026
+
+**Fixed**
+- Fix the Profile tab closing the app the moment it opens
+
+- Asset: `BioLearn.ipa` (50 MB)
+
+
 ## BioLearn 8.2 (build 112) — 3 Dec 2026
 
 **Fixed**
