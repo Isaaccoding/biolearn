@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## TokCatch 1.6 (build 7) — 3 Dec 2026
+
+**Changed**
+- Changed the app icon to a drawn white download arrow on the app's green
+
+- Asset: `TokCatch.ipa` (1 MB)
+
+
 ## TokCatch 1.5 (build 6) — 3 Dec 2026
 
 **Changed**

@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.6",
+          "buildVersion": "7",
+          "marketingVersion": "1.6 (7)",
+          "date": "2026-12-03T18:58:54Z",
+          "localizedDescription": "A new app icon: a crisp white download arrow on TokCatch's green, drawn to match the app's buttons.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v1.6-b7/TokCatch.ipa",
+          "size": 1776644,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.5",
           "buildVersion": "6",
           "marketingVersion": "1.5 (6)",
