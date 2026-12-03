@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.5",
+          "buildVersion": "115",
+          "marketingVersion": "8.5 (115)",
+          "date": "2026-12-03T16:58:32Z",
+          "localizedDescription": "Added: Add Sign in with Apple next to Google on the sign-in screen",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.5-b115/BioLearn.ipa",
+          "size": 51539438,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "8.4",
           "buildVersion": "114",
           "marketingVersion": "8.4 (114)",
