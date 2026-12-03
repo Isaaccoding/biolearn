@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.2",
+          "buildVersion": "112",
+          "marketingVersion": "8.2 (112)",
+          "date": "2026-12-03T15:22:59Z",
+          "localizedDescription": "Fixed: Fix unlocked subject card text in dark mode and keep path progress biology-only",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.2-b112/BioLearn.ipa",
+          "size": 51567630,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "8.1",
           "buildVersion": "111",
           "marketingVersion": "8.1 (111)",

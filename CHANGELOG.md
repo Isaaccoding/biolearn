@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.2 (build 112) — 3 Dec 2026
+
+**Fixed**
+- Fix unlocked subject card text in dark mode and keep path progress biology-only
+
+- Asset: `BioLearn.ipa` (50 MB)
+
+
 ## BioLearn 8.1 (build 111) — 3 Dec 2026
 
 **Added**
