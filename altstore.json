@@ -23,6 +23,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "8.10",
+          "buildVersion": "120",
+          "marketingVersion": "8.10 (120)",
+          "date": "2026-12-03T17:56:14Z",
+          "localizedDescription": "Changed: Changed the remaining upper-case labels that carry placeholders",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.10-b120/BioLearn.ipa",
+          "size": 52344583,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "8.9",
           "buildVersion": "119",
           "marketingVersion": "8.9 (119)",

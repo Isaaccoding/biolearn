@@ -2,6 +2,14 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.10 (build 120) — 3 Dec 2026
+
+**Changed**
+- Changed the remaining upper-case labels that carry placeholders
+
+- Asset: `BioLearn.ipa` (50 MB)
+
+
 ## BioLearn 8.9 (build 119) — 3 Dec 2026
 
 **Changed**
