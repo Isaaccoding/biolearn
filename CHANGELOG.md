@@ -1,6 +1,6 @@
 # Changelog
 
-Every published BioLearn build, newest first. Each release lists what was added,
+Every published BioLearn build, newest first. Each release lists what was added, fixed and changed.
 
 ## BioLearn 8.11 (build 121) — 4 Dec 2026
 
@@ -18,14 +18,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (51 MB)
 
-
 ## BioLearn 8.10 (build 120) — 3 Dec 2026
 
 **Changed**
 - Changed the remaining upper-case labels that carry placeholders
 
 - Asset: `BioLearn.ipa` (50 MB)
-
 
 ## BioLearn 8.9 (build 119) — 3 Dec 2026
 
@@ -34,14 +32,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (50 MB)
 
-
 ## BioLearn 8.8 (build 118) — 3 Dec 2026
 
 **Changed**
 - Apply the SwiftUI Pro and HIG design passes across the app
 
 - Asset: `BioLearn.ipa` (50 MB)
-
 
 ## BioLearn 8.7 (build 117) — 3 Dec 2026
 
@@ -50,14 +46,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (50 MB)
 
-
 ## BioLearn 8.6 (build 116) — 3 Dec 2026
 
 **Fixed**
 - Fix Sign in with Apple failing with a raw error 1000
 
 - Asset: `BioLearn.ipa` (50 MB)
-
 
 ## BioLearn 8.5 (build 115) — 3 Dec 2026
 
@@ -66,14 +60,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (50 MB)
 
-
 ## BioLearn 8.4 (build 114) — 3 Dec 2026
 
 **Changed**
 - Redesign BioLearn around a dark editorial look and dot-matrix reveal
 
 - Asset: `BioLearn.ipa` (50 MB)
-
 
 ## BioLearn 8.3 (build 113) — 3 Dec 2026
 
@@ -82,14 +74,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (50 MB)
 
-
 ## BioLearn 8.2 (build 112) — 3 Dec 2026
 
 **Fixed**
 - Fix unlocked subject card text in dark mode and keep path progress biology-only
 
 - Asset: `BioLearn.ipa` (50 MB)
-
 
 ## BioLearn 8.1 (build 111) — 3 Dec 2026
 
@@ -98,14 +88,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (50 MB)
 
-
 ## BioLearn 8.0 (build 110) — 3 Dec 2026
 
 **Added**
 - Add a hidden maths subject behind the GG2 subject code
 
 - Asset: `BioLearn.ipa` (49 MB)
-
 
 ## BioLearn 7.9.3 (build 109) — 2 Dec 2026
 
@@ -114,14 +102,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (49 MB)
 
-
 ## BioLearn 7.9.2 (build 108) — 2 Dec 2026
 
 **Changed**
 - Give the tabs one design system and rebuild the dock
 
 - Asset: `BioLearn.ipa` (49 MB)
-
 
 ## BioLearn 7.9.1 (build 107) — 1 Dec 2026
 
@@ -131,7 +117,6 @@ Every published BioLearn build, newest first. Each release lists what was added,
   own hand-placed trail
 
 - Asset: `BioLearn.ipa` (49 MB)
-
 
 ## BioLearn 7.9.0 (build 106) — 1 Dec 2026
 
@@ -145,7 +130,6 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (49 MB)
 
-
 ## BioLearn 7.8.3 (build 105) — 1 Dec 2026
 
 **Changed**
@@ -158,14 +142,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (48 MB) · `BioLearn-android.apk` (22 MB)
 
-
 ## BioLearn 7.8.2 (build 104) — 1 Dec 2026
 
 **Changed**
 - Adopt Apple Liquid Glass for the dock
 
 - Asset: `BioLearn.ipa` (48 MB)
-
 
 ## BioLearn 7.8.1 (build 103) — 1 Dec 2026
 
@@ -174,7 +156,6 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (48 MB)
 
-
 ## BioLearn 7.8.0 (build 102) — 1 Dec 2026
 
 **Changed**
@@ -182,13 +163,11 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (47 MB)
 
-
 ## BioLearn 7.7.0 (build 101) — 1 Dec 2026
 
 - Maintenance build
 
 - Asset: `BioLearn.ipa` (45 MB)
-
 
 ## BioLearn 7.7.0 for Android (build 101) — 1 Dec 2026
 
@@ -201,7 +180,6 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn-android.apk` (23 MB)
 
-
 ## BioLearn 7.6.0 for Android (build 100) — 1 Dec 2026
 
 **Added**
@@ -211,7 +189,6 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn-android.apk` (22 MB)
 
-
 ## BioLearn 7.6.0 (build 100) — 1 Dec 2026
 
 **Changed**
@@ -219,14 +196,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (45 MB)
 
-
 ## BioLearn 7.5.1 (build 99) — 1 Dec 2026
 
 **Fixed**
 - Fix shared YouTube links reaching the AI with no content
 
 - Asset: `BioLearn.ipa` (45 MB)
-
 
 ## BioLearn 7.5.1 (build 98) — 1 Dec 2026
 
@@ -236,14 +211,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (45 MB)
 
-
 ## BioLearn 7.5.1 (build 97) — 1 Dec 2026
 
 **Added**
 - Add a skippable Face ID setup step with a 3D SceneKit hero to onboarding
 
 - Asset: `BioLearn.ipa` (45 MB)
-
 
 ## BioLearn 7.5.1 (build 96) — 1 Dec 2026
 
@@ -252,14 +225,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (45 MB)
 
-
 ## BioLearn 7.5.1 (build 95) — 1 Dec 2026
 
 **Changed**
 - Simplify the splash screen to a plain background with only the logo
 
 - Asset: `BioLearn.ipa` (44 MB)
-
 
 ## BioLearn 7.5.1 (build 94) — 1 Dec 2026
 
@@ -268,7 +239,6 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (45 MB)
 
-
 ## BioLearn 7.5.1 (build 93) — 1 Dec 2026
 
 **Fixed**
@@ -276,14 +246,12 @@ Every published BioLearn build, newest first. Each release lists what was added,
 
 - Asset: `BioLearn.ipa` (44 MB)
 
-
 ## BioLearn 7.5.1 (build 92) — 1 Dec 2026
 
 **Fixed**
 - Fix the bottom tab bar getting stuck hidden after lessons, quizzes and jogs
 
 - Asset: `BioLearn.ipa` (44 MB)
-
 
 ## BioLearn 7.5.1 (build 91) — 1 Dec 2026
 
