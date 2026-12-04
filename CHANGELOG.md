@@ -2,6 +2,24 @@
 
 Every published BioLearn build, newest first. Each release lists what was added,
 
+## BioLearn 8.11 (build 121) — 4 Dec 2026
+
+**Added**
+- Add a mistakes deck that keeps missed quiz questions for practice
+- Add a second pass over the questions a quiz got wrong
+
+**Fixed**
+- Fix a corrected repeat answer staying in Mistakes until Continue
+- Fix a missed answer being forgotten when the quiz is left early
+
+**Changed**
+- Changed the extension bundles to carry the app version
+- Changed the mistakes deck to follow the signed-in profile
+- Changed every language table to cover the mistakes practice copy
+
+- Asset: `BioLearn.ipa` (51 MB)
+
+
 ## BioLearn 8.10 (build 120) — 3 Dec 2026
 
 **Changed**
