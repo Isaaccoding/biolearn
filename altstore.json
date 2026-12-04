@@ -30,7 +30,8 @@
           "localizedDescription": "Added: Add a mistakes deck that keeps missed quiz questions for practice\nAdded: Add a second pass over the questions a quiz got wrong\nFixed: Fix a corrected repeat answer staying in Mistakes until Continue\nFixed: Fix a missed answer being forgotten when the quiz is left early\nChanged: Changed the mistakes deck to follow the signed-in profile\nChanged: Changed every language table to cover the mistakes practice copy",
           "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.11-b121/BioLearn.ipa",
           "size": 52498120,
-          "minOSVersion": "17.0"
+          "minOSVersion": "17.0",
+          "sha256": "1b67ebbce301533f56f54fb74c045889941d391a3423321a5a1a48ee7e5fcf87"
         },
         {
           "version": "8.10",
