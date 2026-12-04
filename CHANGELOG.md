@@ -13,7 +13,6 @@ Every published BioLearn build, newest first. Each release lists what was added,
 - Fix a missed answer being forgotten when the quiz is left early
 
 **Changed**
-- Changed the extension bundles to carry the app version
 - Changed the mistakes deck to follow the signed-in profile
 - Changed every language table to cover the mistakes practice copy
 

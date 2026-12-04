@@ -275,6 +275,7 @@
       ],
       "appPermissions": {
         "entitlements": [
+          "com.apple.developer.applesignin",
           "com.apple.security.application-groups"
         ],
         "privacy": {
