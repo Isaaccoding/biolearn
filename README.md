@@ -88,7 +88,7 @@ changed.
 | | iPhone | Android |
 |---|---|---|
 | Platform | iOS 17.0 or later | Android 5.0 or later |
-| Size | ~44 MB | ~23 MB |
+| Size | ~50 MB | ~23 MB |
 | Package | `com.biolearn.BiologyApp` | `com.biolearn.biologyapp` |
 | Languages | 52 interface languages | English course, shared with iOS |
 | Price | Free | Free |
