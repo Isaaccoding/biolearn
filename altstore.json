@@ -294,12 +294,23 @@
       "bundleIdentifier": "com.biolearn.StrideApp",
       "developerName": "Isaac (@madebyIsaac)",
       "subtitle": "Run, level up, keep the streak moving.",
-      "localizedDescription": "Stride turns outdoor runs and treadmill sessions into distance, pace, route history, XP and streaks. It keeps a run log on the device and works without an account. Outdoor runs use your location only while you are tracking; the app asks for when-in-use permission.",
+      "localizedDescription": "Stride is a local-first running tracker with GPS or treadmill runs, calorie estimates, route history, weekly distance goals and streaks. The interface uses a map-led start screen, clean navy-and-indigo styling and a runner app icon. Runs stay on the device; no account is required.",
       "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/stride-icon-1024.png",
       "tintColor": "#58CC02",
       "category": "lifestyle",
       "screenshots": [],
       "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "3",
+          "marketingVersion": "1.2 (3)",
+          "date": "2026-12-05T19:32:12Z",
+          "localizedDescription": "A cleaner navy-and-indigo redesign with a map-led start screen, activity setup tiles, training list and light route maps. Adds a new runner app icon and keeps the local runner login.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v1.2-b3/Stride.ipa",
+          "size": 741874,
+          "minOSVersion": "17.0",
+          "sha256": "9ed5f9e21731a26c64a85583be4a9a9fd3d2dd993942442df139cf259df19593"
+        },
         {
           "version": "1.1",
           "buildVersion": "2",
