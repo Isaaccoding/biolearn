@@ -301,6 +301,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1",
+          "buildVersion": "2",
+          "marketingVersion": "1.1 (2)",
+          "date": "2026-12-05T19:14:57Z",
+          "localizedDescription": "Redesigned in a dark theme, removed the mascot, and added a local runner login screen with a Log out action. Run tracking, history, records and goals carry over.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v1.1-b2/Stride.ipa",
+          "size": 672166,
+          "minOSVersion": "17.0",
+          "sha256": "eb183098313e8ed8045fd23964d25769e1b2dbeff8b885aa97a147be80d01b99"
+        },
+        {
           "version": "1.0",
           "buildVersion": "1",
           "marketingVersion": "1.0 (1)",
