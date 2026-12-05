@@ -1,3 +1,5 @@
+> **Switching back from Guard?** Guard and BioLearn share the bundle identifier `com.biolearn.BiologyApp`. BioLearn 8.11 (121) is older than Guard 9.0 (1), so delete Guard in **AltStore → My Apps** before installing BioLearn; installing over it is not a downgrade.
+
 <div align="center">
 
 <img src="assets/icon.png" width="112" alt="BioLearn app icon">
