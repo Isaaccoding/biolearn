@@ -1,3 +1,5 @@
+> **BioLearn is retired.** Its AltStore source no longer lists BioLearn. The replacement is [Guard](https://github.com/Isaaccoding/Guard), a Safari content blocker with the same bundle identifier. Add the Guard source instead: `https://raw.githubusercontent.com/Isaaccoding/Guard/main/altstore.json`.
+
 <div align="center">
 
 <img src="assets/icon.png" width="112" alt="BioLearn app icon">
@@ -67,19 +69,16 @@ No account, no sign-up and no internet needed — the whole course is inside the
 
 Free Apple IDs re-sign every 7 days; a paid Apple Developer account gets a year.
 
-### Add BioLearn to AltStore
+### BioLearn is retired
 
-AltStore and SideStore can follow this repository as a source, so each new build
-shows up as an update instead of a manual download:
+This source no longer lists BioLearn. Add the Guard source instead:
 
 ```
-https://raw.githubusercontent.com/Isaaccoding/biolearn/main/altstore.json
+https://raw.githubusercontent.com/Isaaccoding/Guard/main/altstore.json
 ```
 
-In AltStore open **My Apps → + → Add Source**, paste the link, then install
-BioLearn from the **BioLearn builds** source. SideStore takes the same link under
-**Sources → +**. Every published build is listed with its version, size and what
-changed.
+In AltStore open **My Apps → + → Add Source**, paste the Guard link, then install
+Guard. SideStore takes the same link under **Sources → +**.
 
 ## Requirements
 
