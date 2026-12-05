@@ -1,13 +1,293 @@
 {
-  "name": "BioLearn builds (retired)",
+  "name": "BioLearn builds",
   "identifier": "com.isaaccoding.biolearn.source",
-  "subtitle": "BioLearn has been retired. Use Guard.",
-  "description": "BioLearn is no longer distributed through this source. Guard is its replacement: a Safari content blocker for adult content with the same bundle identifier. Add https://raw.githubusercontent.com/Isaaccoding/Guard/main/altstore.json to AltStore instead.",
-  "iconURL": "https://raw.githubusercontent.com/Isaaccoding/Guard/main/assets/guard-icon-1024.png",
-  "headerURL": "https://raw.githubusercontent.com/Isaaccoding/Guard/main/assets/guard-header-3x2.png",
-  "website": "https://github.com/Isaaccoding/Guard",
-  "tintColor": "#22D3A6",
-  "featuredApps": [],
-  "apps": [],
+  "subtitle": "Unsigned BioLearn IPAs, one per build.",
+  "description": "Every published BioLearn build, ready for AltStore or SideStore to sign with your own Apple ID. Biology in three-minute lessons, interactive labs, a Plant Hunt for what is growing near you, and a jog tracker that keeps your streak alive.",
+  "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/icon-1024.png",
+  "headerURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/header.png",
+  "website": "https://github.com/Isaaccoding/biolearn",
+  "tintColor": "#58CC02",
+  "featuredApps": [
+    "com.biolearn.BiologyApp"
+  ],
+  "apps": [
+    {
+      "name": "BioLearn",
+      "bundleIdentifier": "com.biolearn.BiologyApp",
+      "developerName": "Isaac (@madebyIsaac)",
+      "subtitle": "Learn biology one small discovery at a time.",
+      "localizedDescription": "Short guided lessons with one idea each: read a short explanation, answer a few questions, then meet the concept again in a quiz. XP, streaks and hearts keep the habit going, with interactive labs for photosynthesis, osmosis, genetics and natural selection, a Plant Hunt that matches the plants near you, and a jog tracker for your route and pace.",
+      "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/icon-1024.png",
+      "tintColor": "#58CC02",
+      "category": "education",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "8.11",
+          "buildVersion": "121",
+          "marketingVersion": "8.11 (121)",
+          "date": "2026-12-04T21:15:39Z",
+          "localizedDescription": "Added: Add a mistakes deck that keeps missed quiz questions for practice\nAdded: Add a second pass over the questions a quiz got wrong\nFixed: Fix a corrected repeat answer staying in Mistakes until Continue\nFixed: Fix a missed answer being forgotten when the quiz is left early\nChanged: Changed the mistakes deck to follow the signed-in profile\nChanged: Changed every language table to cover the mistakes practice copy",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.11-b121/BioLearn.ipa",
+          "size": 52498120,
+          "minOSVersion": "17.0",
+          "sha256": "1b67ebbce301533f56f54fb74c045889941d391a3423321a5a1a48ee7e5fcf87"
+        },
+        {
+          "version": "8.10",
+          "buildVersion": "120",
+          "marketingVersion": "8.10 (120)",
+          "date": "2026-12-03T17:56:14Z",
+          "localizedDescription": "Changed: Changed the remaining upper-case labels that carry placeholders",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.10-b120/BioLearn.ipa",
+          "size": 52344583,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "8.9",
+          "buildVersion": "119",
+          "marketingVersion": "8.9 (119)",
+          "date": "2026-12-03T17:47:18Z",
+          "localizedDescription": "Changed: Changed the app's chrome copy and type to stop reading as AI-generated",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.9-b119/BioLearn.ipa",
+          "size": 52344582,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "8.8",
+          "buildVersion": "118",
+          "marketingVersion": "8.8 (118)",
+          "date": "2026-12-03T17:34:40Z",
+          "localizedDescription": "Changed: Apply the SwiftUI Pro and HIG design passes across the app",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.8-b118/BioLearn.ipa",
+          "size": 51680062,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "8.7",
+          "buildVersion": "117",
+          "marketingVersion": "8.7 (117)",
+          "date": "2026-12-03T17:20:51Z",
+          "localizedDescription": "Added: Add a Delete Profile action under Sign Out",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.7-b117/BioLearn.ipa",
+          "size": 51587758,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "8.6",
+          "buildVersion": "116",
+          "marketingVersion": "8.6 (116)",
+          "date": "2026-12-03T17:09:05Z",
+          "localizedDescription": "Fixed: Fix Sign in with Apple failing with a raw error 1000",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.6-b116/BioLearn.ipa",
+          "size": 51539598,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "8.5",
+          "buildVersion": "115",
+          "marketingVersion": "8.5 (115)",
+          "date": "2026-12-03T16:58:32Z",
+          "localizedDescription": "Added: Add Sign in with Apple next to Google on the sign-in screen",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.5-b115/BioLearn.ipa",
+          "size": 51539438,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "8.4",
+          "buildVersion": "114",
+          "marketingVersion": "8.4 (114)",
+          "date": "2026-12-03T16:44:19Z",
+          "localizedDescription": "Changed: Redesign BioLearn around a dark editorial look and dot-matrix reveal",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.4-b114/BioLearn.ipa",
+          "size": 51473438,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "8.3",
+          "buildVersion": "113",
+          "marketingVersion": "8.3 (113)",
+          "date": "2026-12-03T16:10:56Z",
+          "localizedDescription": "Fixed: Fix the Profile tab closing the app the moment it opens",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.3-b113/BioLearn.ipa",
+          "size": 51443790,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "8.2",
+          "buildVersion": "112",
+          "marketingVersion": "8.2 (112)",
+          "date": "2026-12-03T15:22:59Z",
+          "localizedDescription": "Fixed: Fix unlocked subject card text in dark mode and keep path progress biology-only",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.2-b112/BioLearn.ipa",
+          "size": 51567630,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "8.1",
+          "buildVersion": "111",
+          "marketingVersion": "8.1 (111)",
+          "date": "2026-12-03T15:13:01Z",
+          "localizedDescription": "Added: Add Deutsch with a Balladen curriculum behind the GG3 subject code",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.1-b111/BioLearn.ipa",
+          "size": 51567630,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "8.0",
+          "buildVersion": "110",
+          "marketingVersion": "8.0 (110)",
+          "date": "2026-12-03T05:54:52Z",
+          "localizedDescription": "Added: Add a hidden maths subject behind the GG2 subject code",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v8.0-b110/BioLearn.ipa",
+          "size": 51345054,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.9.3",
+          "buildVersion": "109",
+          "marketingVersion": "7.9.3 (109)",
+          "date": "2026-12-02T17:43:52Z",
+          "localizedDescription": "Changed: Fade between tabs instead of swapping them",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.9.3-b109/BioLearn.ipa",
+          "size": 50730448,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.9.2",
+          "buildVersion": "108",
+          "marketingVersion": "7.9.2 (108)",
+          "date": "2026-12-02T17:26:27Z",
+          "localizedDescription": "Changed: Give the tabs one design system and rebuild the dock",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.9.2-b108/BioLearn.ipa",
+          "size": 50723840,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.9.1",
+          "buildVersion": "107",
+          "marketingVersion": "7.9.1 (107)",
+          "date": "2026-12-01T20:21:16Z",
+          "localizedDescription": "Changed: Learning paths no longer follow a fixed four-step zigzag. Nodes scatter sideways and the rows are spaced unevenly, so every topic and unit draws its own hand-placed trail.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.9.1-b107/BioLearn.ipa",
+          "size": 50795728,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.9.0",
+          "buildVersion": "106",
+          "marketingVersion": "7.9.0 (106)",
+          "date": "2026-12-01T19:39:12Z",
+          "localizedDescription": "Changed: Keep the dock's glass selection inside the bar",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.9.0-b106/BioLearn.ipa",
+          "size": 50796656,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.8.3",
+          "buildVersion": "105",
+          "marketingVersion": "7.8.3 (105)",
+          "date": "2026-12-01T18:59:51Z",
+          "localizedDescription": "Changed: Make the Liquid Glass dock hold-and-drag interactive",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.8.3-b105/BioLearn.ipa",
+          "size": 49393826,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.8.2",
+          "buildVersion": "104",
+          "marketingVersion": "7.8.2 (104)",
+          "date": "2026-12-01T18:42:12Z",
+          "localizedDescription": "Changed: Adopt Apple Liquid Glass for the dock",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.8.2-b104/BioLearn.ipa",
+          "size": 49421954,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.8.1",
+          "buildVersion": "103",
+          "marketingVersion": "7.8.1 (103)",
+          "date": "2026-12-01T18:31:41Z",
+          "localizedDescription": "Added: Add notification and location setup pages and a liquid-glass dock",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.8.1-b103/BioLearn.ipa",
+          "size": 49292434,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.8.0",
+          "buildVersion": "102",
+          "marketingVersion": "7.8.0 (102)",
+          "date": "2026-12-01T18:19:56Z",
+          "localizedDescription": "Changed: Rebuild the Profile screen as a proper settings surface",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.8.0-b102/BioLearn.ipa",
+          "size": 49226962,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.7.0",
+          "buildVersion": "101",
+          "marketingVersion": "7.7.0 (101)",
+          "date": "2026-12-01T17:55:53Z",
+          "localizedDescription": "Maintenance build.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.7.0-b101/BioLearn.ipa",
+          "size": 46839621,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.6.0",
+          "buildVersion": "100",
+          "marketingVersion": "7.6.0 (100)",
+          "date": "2026-12-01T16:41:00Z",
+          "localizedDescription": "Changed: Redesign the interface around ink-black actions",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.6.0-b100/BioLearn.ipa",
+          "size": 46320117,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.5.1",
+          "buildVersion": "99",
+          "marketingVersion": "7.5.1 (99)",
+          "date": "2026-12-01T16:13:32Z",
+          "localizedDescription": "Fixed: Fix shared YouTube links reaching the AI with no content",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.5.1-b99/BioLearn.ipa",
+          "size": 46314228,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.5.1",
+          "buildVersion": "98",
+          "marketingVersion": "7.5.1 (98)",
+          "date": "2026-12-01T14:43:19Z",
+          "localizedDescription": "Added: Add an anonymous first-launch install check-in\nAdded: Add an AltStore source manifest that publishes with every build",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.5.1-b98/BioLearn.ipa",
+          "size": 46250276,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "7.5.1",
+          "buildVersion": "97",
+          "marketingVersion": "7.5.1 (97)",
+          "date": "2026-12-01T14:25:41Z",
+          "localizedDescription": "Added: Add a skippable Face ID setup step with a 3D SceneKit hero to onboarding",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/v7.5.1-b97/BioLearn.ipa",
+          "size": 46248740,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.applesignin",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "BioLearn uses the camera to photograph plants for identification with Pl@ntNet.",
+          "NSFaceIDUsageDescription": "BioLearn uses Face ID to approve access to your profile and progress.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "BioLearn keeps tracking your live jogging route, distance, and pace when the screen is locked or you switch apps during a jog.",
+          "NSLocationWhenInUseUsageDescription": "BioLearn uses your location to estimate your climate zone, suggest plants nearby, and track your jogging route.",
+          "NSPhotoLibraryUsageDescription": "BioLearn lets you choose a photo of a plant to identify with Pl@ntNet."
+        }
+      }
+    }
+  ],
   "news": []
 }
