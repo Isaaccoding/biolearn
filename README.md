@@ -83,6 +83,10 @@ BioLearn from the **BioLearn builds** source. SideStore takes the same link unde
 **Sources → +**. Every published build is listed with its version, size and what
 changed.
 
+The same source also carries **Stride** and **TikCatch**. TikCatch is an iPhone
+client for a self-hosted TikTok/Facebook catcher, so its server must be running on
+the same Wi-Fi before you use it.
+
 ## Requirements
 
 | | iPhone | Android |

@@ -1,15 +1,16 @@
 {
   "name": "BioLearn builds",
   "identifier": "com.isaaccoding.biolearn.source",
-  "subtitle": "Unsigned BioLearn and Stride IPAs, one per build.",
-  "description": "Every published BioLearn and Stride build, ready for AltStore or SideStore to sign with your own Apple ID. Biology in three-minute lessons, interactive labs, a Plant Hunt for what is growing near you, and a separate Stride running app with GPS distance, pace and a run log.",
+  "subtitle": "Unsigned BioLearn, Stride and TikCatch IPAs, one per build.",
+  "description": "Every published BioLearn, Stride and TikCatch build, ready for AltStore or SideStore to sign with your own Apple ID. Biology in three-minute lessons, interactive labs, a Plant Hunt for what is growing near you, a separate Stride running app with GPS distance, pace and a run log, and TikCatch, a Duolingo-inspired TikTok and Facebook catcher for clean videos.",
   "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/icon-1024.png",
   "headerURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/header.png",
   "website": "https://github.com/Isaaccoding/biolearn",
   "tintColor": "#58CC02",
   "featuredApps": [
     "com.biolearn.BiologyApp",
-    "com.biolearn.StrideApp"
+    "com.biolearn.StrideApp",
+    "com.cookieoffical.tikcatch"
   ],
   "apps": [
     {
@@ -341,7 +342,39 @@
           "NSLocationWhenInUseUsageDescription": "Stride uses your location to measure the distance, pace, and route of outdoor runs."
         }
       }
+    },
+    {
+      "name": "TikCatch",
+      "bundleIdentifier": "com.cookieoffical.tikcatch",
+      "developerName": "Cookie_Offical",
+      "subtitle": "Clean TikTok and Facebook videos, no watermark.",
+      "localizedDescription": "TikCatch is a Duolingo-inspired TikTok and Facebook catcher. Paste a public link, pick a quality and save the clean original without a watermark. The iPhone app connects to the TikCatch companion server on your computer over the same Wi-Fi; it is the client, not a standalone downloader.",
+      "iconURL": "https://tikcatch-altstore-xnlzxp-preview.freebuff.site/icon.png",
+      "tintColor": "#58CC02",
+      "category": "photo-video",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "marketingVersion": "1.0 (1)",
+          "date": "2026-12-06T15:42:00Z",
+          "localizedDescription": "Initial release: an original Duolingo-inspired interface, native iPhone download bridge and share sheet. Requires the TikCatch server on the same Wi-Fi.",
+          "downloadURL": "https://tikcatch-altstore-xnlzxp-preview.freebuff.site/TikCatch.ipa",
+          "size": 924316,
+          "minOSVersion": "17.0",
+          "sha256": "d5fc284f0aec88b4a7fa22e348e2ef9c95d97ea6ee710f728bf8c5aa11841275"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "TikCatch connects to the catcher server running on your computer over your local Wi-Fi network.",
+          "NSPhotoLibraryAddUsageDescription": "TikCatch lets you save downloaded videos to your photo library."
+        }
+      }
     }
   ],
-  "news": []
+  "news": [],
+  "nsfw": false
 }
