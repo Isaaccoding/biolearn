@@ -105,9 +105,10 @@ See [CHANGELOG.md](CHANGELOG.md) for the full history, or
 
 ## About this repository
 
-This repository is a download page, not the source. BioLearn is built locally and only
-the finished `BioLearn.ipa` and `BioLearn-android.apk` are uploaded as release assets —
-there are no source folders, project files or signing credentials here.
+This repository is a download page, not the source. BioLearn, Stride and TikCatch
+are built locally and only their finished IPA assets (plus the BioLearn Android APK)
+are uploaded as release assets — there are no source folders, project files or
+signing credentials here.
 
 ## Questions
 
