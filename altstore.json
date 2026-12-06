@@ -358,9 +358,9 @@
           "version": "4.0",
           "buildVersion": "7",
           "marketingVersion": "4.0 (7)",
-          "date": "2026-12-06T18:25:33Z",
+          "date": "2026-12-06T18:35:00Z",
           "localizedDescription": "Dynamic Island and Lock Screen Live Activity with byte-level download progress, a pure-black theme, wrapping layouts for narrow screens, and Library fixes for unique IDs, video matching and sidecar cleanup.",
-          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/tikcatch-v4.0-b7-r1/TikCatch.ipa",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/tikcatch-v4.0-b7-final/TikCatch.ipa",
           "size": 2195144,
           "minOSVersion": "17.0",
           "sha256": "9ee645500c2b1a29146f9a7168dff2b3423f42d91e78574e21fc1e4d6fd0550b"
