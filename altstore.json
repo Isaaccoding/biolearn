@@ -2,7 +2,7 @@
   "name": "BioLearn builds",
   "identifier": "com.isaaccoding.biolearn.source",
   "subtitle": "Unsigned BioLearn, Stride and TikCatch IPAs, one per build.",
-  "description": "Every published BioLearn, Stride and TikCatch build, ready for AltStore or SideStore to sign with your own Apple ID. Biology in three-minute lessons, interactive labs, a Plant Hunt for what is growing near you, a separate Stride running app with GPS distance, pace and a run log, and TikCatch, a dark standalone TikTok catcher with on-device downloads, captions/hashtags and playback.",
+  "description": "Every published BioLearn, Stride and TikCatch build, ready for AltStore or SideStore to sign with your own Apple ID. Biology in three-minute lessons, interactive labs, a Plant Hunt for what is growing near you, a separate Stride running app with GPS distance, pace and a run log, and TikCatch, a dark standalone TikTok catcher with on-device downloads, saved captions/hashtags, a caption viewer and playback.",
   "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/icon-1024.png",
   "headerURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/header.png",
   "website": "https://github.com/Isaaccoding/biolearn",
@@ -348,12 +348,23 @@
       "bundleIdentifier": "com.cookieoffical.tikcatch",
       "developerName": "Cookie_Offical",
       "subtitle": "Clean TikTok videos, captions and hashtags.",
-      "localizedDescription": "TikCatch is a standalone, on-device TikTok downloader with a dark Catch, Library and Account interface. Paste a public video link, profile link or @handle. Profile links bring up to the newest 10 public videos. Every catch is playable in the app and keeps its caption, hashtags and source in a text sidecar beside the video. Library shows the hashtags, copies the caption and shares the video together with that sidecar. Downloads are kept in Library and saved to Photos when access is allowed. No computer, server, account or local-network setup is needed.",
+      "localizedDescription": "TikCatch is a standalone, on-device TikTok downloader with a dark Catch, Library and Account interface. Paste a public video link, profile link or @handle. Profile links bring up to the newest 10 public videos. Every catch is playable in the app and keeps its caption, hashtags and source in a text sidecar beside the video. Library shows the hashtags, opens and copies the exact saved caption text, and shares the video together with that sidecar. Downloads are kept in Library and saved to Photos when access is allowed. No computer, server, account or local-network setup is needed.",
       "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/tikcatch-icon-1024.png",
       "tintColor": "#58CC02",
       "category": "photo-video",
       "screenshots": [],
       "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "5",
+          "marketingVersion": "2.1 (5)",
+          "date": "2026-12-06T17:09:05Z",
+          "localizedDescription": "Final hashtags and playback build: every catch saves a .txt sidecar with its caption, hashtags and source; Library opens and copies that text, shows hashtags, and shares the video with its sidecar; tap any Library row or the completion-card Play button to watch the video; old 2.0 catches get sidecars backfilled; sidecar write failures and missing movie files are surfaced instead of silent.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/tikcatch-v2.1-b5/TikCatch.ipa",
+          "size": 1569323,
+          "minOSVersion": "17.0",
+          "sha256": "d15a8954cfcb7801515b52c24ee16c154ad77b895244fe50816a2151bc5597a6"
+        },
         {
           "version": "2.1",
           "buildVersion": "4",
