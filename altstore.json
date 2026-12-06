@@ -2,7 +2,7 @@
   "name": "BioLearn builds",
   "identifier": "com.isaaccoding.biolearn.source",
   "subtitle": "Unsigned BioLearn, Stride and TikCatch IPAs, one per build.",
-  "description": "Every published BioLearn, Stride and TikCatch build, ready for AltStore or SideStore to sign with your own Apple ID. Biology in three-minute lessons, interactive labs, a Plant Hunt for what is growing near you, a separate Stride running app with GPS distance, pace and a run log, and TikCatch, a Duolingo-inspired TikTok and Facebook catcher for clean videos.",
+  "description": "Every published BioLearn, Stride and TikCatch build, ready for AltStore or SideStore to sign with your own Apple ID. Biology in three-minute lessons, interactive labs, a Plant Hunt for what is growing near you, a separate Stride running app with GPS distance, pace and a run log, and TikCatch, a dark standalone TikTok catcher with on-device downloads.",
   "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/icon-1024.png",
   "headerURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/header.png",
   "website": "https://github.com/Isaaccoding/biolearn",
@@ -347,13 +347,24 @@
       "name": "TikCatch",
       "bundleIdentifier": "com.cookieoffical.tikcatch",
       "developerName": "Cookie_Offical",
-      "subtitle": "Clean TikTok and Facebook videos, no watermark.",
-      "localizedDescription": "TikCatch is a Duolingo-inspired TikTok and Facebook catcher. Paste a public link, pick a quality and save the clean original without a watermark. The iPhone app connects to the TikCatch companion server on your computer over the same Wi-Fi; it is the client, not a standalone downloader.",
+      "subtitle": "Clean TikTok videos, on your iPhone.",
+      "localizedDescription": "TikCatch is a standalone, on-device TikTok downloader with a dark Catch, Library and Account interface. Paste a public video link, profile link or @handle. Video links bring one catch; profile links bring up to the newest 10 public videos. Downloads are kept in Library and saved to Photos when access is allowed. No computer, server, account or local-network setup is needed.",
       "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/tikcatch-icon-1024.png",
       "tintColor": "#58CC02",
       "category": "photo-video",
       "screenshots": [],
       "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "2",
+          "marketingVersion": "2.0 (2)",
+          "date": "2026-12-06T16:41:19Z",
+          "localizedDescription": "Standalone rewrite: no companion server, no LAN setup and no account. New dark Catch / Library / Account interface, on-device TikTok resolution, up to 10 public videos from a profile link, local Library storage and automatic save to Photos when allowed.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/tikcatch-v2.0-b2/TikCatch.ipa",
+          "size": 1290571,
+          "minOSVersion": "17.0",
+          "sha256": "38fa4549ca086ee8050edab36cacc87c42d7dd4bf21689061201df765707172f"
+        },
         {
           "version": "1.0",
           "buildVersion": "1",
@@ -369,8 +380,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "TikCatch connects to the catcher server running on your computer over your local Wi-Fi network.",
-          "NSPhotoLibraryAddUsageDescription": "TikCatch lets you save downloaded videos to your photo library."
+          "NSPhotoLibraryAddUsageDescription": "TikCatch saves the videos you download to your photo library."
         }
       }
     }
