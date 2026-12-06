@@ -356,6 +356,17 @@
       "versions": [
         {
           "version": "2.1",
+          "buildVersion": "4",
+          "marketingVersion": "2.1 (4)",
+          "date": "2026-12-06T17:04:21Z",
+          "localizedDescription": "Hashtags and playback update: every catch saves a .txt sidecar with its caption, hashtags and source; Library shows the hashtags and copies the caption or shares the video with its sidecar; tap any Library row or the completion-card Play button to watch the downloaded video; old 2.0 catches get sidecars backfilled; one sheet presenter per screen and a clear missing-file player state.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/tikcatch-v2.1-b4/TikCatch.ipa",
+          "size": 1484139,
+          "minOSVersion": "17.0",
+          "sha256": "1e23b0724f36604c3ebf34b110fdd0869861e4a624afd2d2dfc7397fb47317ce"
+        },
+        {
+          "version": "2.1",
           "buildVersion": "3",
           "marketingVersion": "2.1 (3)",
           "date": "2026-12-06T16:59:58Z",
