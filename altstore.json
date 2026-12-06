@@ -2,7 +2,7 @@
   "name": "BioLearn builds",
   "identifier": "com.isaaccoding.biolearn.source",
   "subtitle": "Unsigned BioLearn, Stride and TikCatch IPAs, one per build.",
-  "description": "Every published BioLearn, Stride and TikCatch build, ready for AltStore or SideStore to sign with your own Apple ID. Biology in three-minute lessons, interactive labs, a Plant Hunt for what is growing near you, a separate Stride running app with GPS distance, pace and a run log, and TikCatch, a fully redesigned iOS 26-style standalone TikTok catcher with on-device downloads, saved captions/hashtags, a caption viewer, playback and a TikTok posting handoff.",
+  "description": "Every published BioLearn, Stride and TikCatch build, ready for AltStore or SideStore to sign with your own Apple ID. Biology in three-minute lessons, interactive labs, a Plant Hunt for what is growing near you, a separate Stride running app with GPS distance, pace and a run log, and TikCatch, a pure-black standalone TikTok catcher with Dynamic Island and Lock Screen Live Activity download progress, on-device downloads, saved captions/hashtags, playback and a TikTok posting handoff.",
   "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/icon-1024.png",
   "headerURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/header.png",
   "website": "https://github.com/Isaaccoding/biolearn",
@@ -348,12 +348,23 @@
       "bundleIdentifier": "com.cookieoffical.tikcatch",
       "developerName": "Cookie_Offical",
       "subtitle": "Catch, keep and post TikTok videos.",
-      "localizedDescription": "TikCatch is a standalone, on-device TikTok downloader rebuilt with an iOS 26 Liquid Glass-inspired dark interface and chunky green Duolingo-style buttons. Paste a public video link or a profile/page link; videos bring one catch and pages bring up to the newest 10 public videos. Every catch keeps its caption, hashtags and source in a text sidecar beside the video, and Library lets you view, copy and share that text. Tap any catch to play it with AVKit controls, or choose Post to TikTok to hand the video and caption to TikTok and confirm the post in your own account. Downloads stay on the iPhone; no server, local-network setup or TikCatch account is needed. Direct silent posting requires TikTok developer credentials and is not bundled.",
+      "localizedDescription": "TikCatch is a standalone, on-device TikTok downloader rebuilt with a pure-black iOS 26 Liquid Glass-inspired interface and chunky green Duolingo-style buttons. Paste a public video link or a profile/page link; videos bring one catch and pages bring up to the newest 10 public videos. Watch downloads in the Dynamic Island or Lock Screen Live Activity, with byte-level progress that continues while the app is in the background. Every catch keeps its caption, hashtags and source in a text sidecar beside the video, and Library lets you view, copy and share that text. Tap any catch to play it with AVKit controls, or choose Post to TikTok to hand the video and caption to TikTok and confirm the post in your own account. Downloads stay on the iPhone; no server, local-network setup or TikCatch account is needed. Direct silent posting requires TikTok developer credentials and is not bundled.",
       "iconURL": "https://raw.githubusercontent.com/Isaaccoding/biolearn/main/assets/tikcatch-icon-1024.png",
       "tintColor": "#58CC02",
       "category": "photo-video",
       "screenshots": [],
       "versions": [
+        {
+          "version": "4.0",
+          "buildVersion": "7",
+          "marketingVersion": "4.0 (7)",
+          "date": "2026-12-06T18:16:08Z",
+          "localizedDescription": "Dynamic Island and Lock Screen Live Activity with byte-level download progress, a pure-black theme, wrapping layouts for narrow screens, and Library fixes for unique IDs, video matching and sidecar cleanup.",
+          "downloadURL": "https://github.com/Isaaccoding/biolearn/releases/download/tikcatch-v4.0-b7/TikCatch.ipa",
+          "size": 2195144,
+          "minOSVersion": "17.0",
+          "sha256": "9ee645500c2b1a29146f9a7168dff2b3423f42d91e78574e21fc1e4d6fd0550b"
+        },
         {
           "version": "3.0",
           "buildVersion": "6",
